@@ -3,6 +3,7 @@ Guitar VST3 Plugins
 A suite of guitar effect plugins built with MATLAB's audioPlugin framework for VST3 export.
 All effects use sample-rate-aware state resets, stereo-safe buffer handling, and dry/wet mixing where applicable.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 PLUGINS
 
@@ -22,6 +23,7 @@ Chorus: Stereo circular-buffer chorus with quadrature LFO modulation, fractional
 
 Reverb: Algorithmic stereo reverb with pre-delay, Room/Hall comb-tank spacing, internal damping, Schroeder all-pass diffusion, and Decay/Mix controls.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Repo Notes
 
